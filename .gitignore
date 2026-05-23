@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+dist-output*/
+dist-*/
+win-unpacked/
+*.asar
+resources/
+temp-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.arts/
+.codeartsdoer/
+settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Electron
+*.log
+*.swp
+*.swo
+
+# Config
+*.local
